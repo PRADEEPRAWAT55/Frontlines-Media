@@ -1,0 +1,112 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "Tech Innovations Inc",
+      "location": "San Francisco, CA",
+      "industry": "Technology",
+      "employees": 5000,
+      "founded": 2010,
+      "description": "Leading software development company specializing in AI and machine learning"
+    },
+    {
+      "id": 2,
+      "name": "Green Energy Solutions",
+      "location": "Denver, CO",
+      "industry": "Energy",
+      "employees": 1200,
+      "founded": 2015,
+      "description": "Renewable energy solutions provider focused on solar and wind power"
+    },
+    {
+      "id": 3,
+      "name": "HealthCare Plus",
+      "location": "Boston, MA",
+      "industry": "Healthcare",
+      "employees": 3500,
+      "founded": 2008,
+      "description": "Innovative healthcare platform for patient management and telemedicine"
+    },
+    {
+      "id": 4,
+      "name": "FinanceHub Global",
+      "location": "New York, NY",
+      "industry": "Finance",
+      "employees": 8000,
+      "founded": 2005,
+      "description": "Financial services and investment management company"
+    },
+    {
+      "id": 5,
+      "name": "EduLearn Technologies",
+      "location": "Seattle, WA",
+      "industry": "Education",
+      "employees": 800,
+      "founded": 2018,
+      "description": "EdTech platform providing personalized learning solutions"
+    },
+    {
+      "id": 6,
+      "name": "RetailMax Corporation",
+      "location": "Chicago, IL",
+      "industry": "Retail",
+      "employees": 15000,
+      "founded": 2000,
+      "description": "Multi-channel retail company with strong e-commerce presence"
+    },
+    {
+      "id": 7,
+      "name": "CloudBase Systems",
+      "location": "Austin, TX",
+      "industry": "Technology",
+      "employees": 450,
+      "founded": 2019,
+      "description": "Cloud infrastructure and DevOps solutions provider"
+    },
+    {
+      "id": 8,
+      "name": "ManufacturePro Ltd",
+      "location": "Detroit, MI",
+      "industry": "Manufacturing",
+      "employees": 6000,
+      "founded": 1995,
+      "description": "Industrial manufacturing company with IoT integration"
+    },
+    {
+      "id": 9,
+      "name": "TravelGo Inc",
+      "location": "Los Angeles, CA",
+      "industry": "Travel",
+      "employees": 2200,
+      "founded": 2012,
+      "description": "Travel booking and tour management platform"
+    },
+    {
+      "id": 10,
+      "name": "FoodChain Logistics",
+      "location": "Dallas, TX",
+      "industry": "Logistics",
+      "employees": 1800,
+      "founded": 2011,
+      "description": "Supply chain and logistics management for food industry"
+    },
+    {
+      "id": 11,
+      "name": "MediaConnect Studios",
+      "location": "Los Angeles, CA",
+      "industry": "Media",
+      "employees": 950,
+      "founded": 2014,
+      "description": "Digital media production and content creation company"
+    },
+    {
+      "id": 12,
+      "name": "AgriTech Innovations",
+      "location": "Iowa City, IA",
+      "industry": "Agriculture",
+      "employees": 350,
+      "founded": 2016,
+      "description": "Agricultural technology solutions for precision farming"
+    }
+  ]
+}
